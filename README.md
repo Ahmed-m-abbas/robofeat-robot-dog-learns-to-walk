@@ -1,6 +1,6 @@
 # Robot Dog Learns to Walk
 
-The code from the RoboFeat video **"This Robot Dog Taught Itself to Walk | Webots AI You Can Try"**.
+The code from the RoboFeat video **"Teach a Robot Dog to Walk with AI | Webots Python Project"**.
 A simulated robot dog, Biscuit, learns to walk through five rooms by trial and error (reinforcement learning, PPO) in the free simulator Webots. The learning code is plain Python with numpy.
 
 ## What you need
